@@ -4,15 +4,15 @@
   <source media="(prefers-reduced-motion: reduce) and (max-width: 1050px)" srcset="./still-header-mobile-light.svg">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./still-header-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./still-header-light.svg">
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./header-mobile-dark.svg?v=5">
-  <source media="(max-width: 1050px)" srcset="./header-mobile-light.svg?v=5">
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=5">
-  <img align="top" width="100%" src="./header-light.svg?v=5" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./jitter-header-mobile-dark.svg?v=5">
+  <source media="(max-width: 1050px)" srcset="./jitter-header-mobile-light.svg?v=5">
+  <source media="(prefers-color-scheme: dark)" srcset="./jitter-header-dark.svg?v=5">
+  <img align="top" width="100%" src="./jitter-header-light.svg?v=5" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
 </picture></a><a href="mailto:mukherjeerudrashis@gmail.com"><picture>
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./email-mobile-dark.svg?v=5">
-  <source media="(max-width: 1050px)" srcset="./email-mobile-light.svg?v=5">
-  <source media="(prefers-color-scheme: dark)" srcset="./email-dark.svg?v=5">
-  <img align="top" width="100%" src="./email-light.svg?v=5" alt="Email · mukherjeerudrashis@gmail.com">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./contact-email-mobile-dark.svg?v=5">
+  <source media="(max-width: 1050px)" srcset="./contact-email-mobile-light.svg?v=5">
+  <source media="(prefers-color-scheme: dark)" srcset="./contact-email-dark.svg?v=5">
+  <img align="top" width="100%" src="./contact-email-light.svg?v=5" alt="Email · mukherjeerudrashis@gmail.com">
 </picture></a><a href="https://www.linkedin.com/in/rudrashis-mukherjee-479a04381/"><picture>
   <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./linkedin-mobile-dark.svg?v=5">
   <source media="(max-width: 1050px)" srcset="./linkedin-mobile-light.svg?v=5">
