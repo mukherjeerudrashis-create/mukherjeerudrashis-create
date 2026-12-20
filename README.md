@@ -7,7 +7,10 @@
 <br/>
 
 <div align="center">
-  <img src="https://i.pinimg.com/originals/fc/21/16/fc2116fb21de12a62d4b36c31bbb1e6f.gif" width="300" alt="Anime coding gif"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./portrait-dark.svg">
+    <img src="./portrait-light.svg" width="420" alt="ASCII portrait of Rudrashis Mukherjee">
+  </picture>
 </div>
 
 ### 👨‍💻 About Me
