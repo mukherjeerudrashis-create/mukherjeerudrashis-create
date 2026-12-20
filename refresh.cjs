@@ -9,10 +9,22 @@ async function collect(){
  const {data} = await response.json();
  assert.equal(data.profileName,'rudra_rises');
  const profiles = data.platformProfiles.platformProfiles;
+ // Preserve the last complete chart when Codolio returns a partial response.
+ for(const name of ['leetcode','geeksforgeeks','codeforces','codechef']){
+  const profile=profiles.find(p=>p.platform===name);
+  const stats=profile?.totalQuestionStats;
+  const activity=profile?.dailyActivityStatsResponse;
+  assert(Number.isSafeInteger(stats?.totalQuestionCounts) && !stats.error, name+' totals unavailable');
+  assert(activity?.submissionCalendar && !activity.error && Object.keys(activity.submissionCalendar).length, name+' activity unavailable');
+ }
  const platforms = profiles.filter(p=>['leetcode','geeksforgeeks'].includes(p.platform));
  assert.equal(platforms.length,2);
  const totals = profiles.reduce((a,p)=>a+(p.totalQuestionStats?.totalQuestionCounts??0),0);
- const levels = ['easy','medium','hard'].map(level=>platforms.reduce((a,p)=>a+p.totalQuestionStats[level+'QuestionCounts'],0));
+ const levels = ['easy','medium','hard'].map(level=>platforms.reduce((a,p)=>{
+  const count=p.totalQuestionStats[level+'QuestionCounts'];
+  assert(Number.isSafeInteger(count)&&count>=0,'Missing '+level+' count');
+  return a+count;
+ },0));
  const dsa = levels.reduce((a,b)=>a+b,0);
  const today = Date.parse(iso(Date.now()+5.5*3600000));
  const monday = today-((new Date(today).getUTCDay()+6)%7)*day;
@@ -22,6 +34,7 @@ async function collect(){
  for(const p of profiles){
   for(const [timestamp,n] of Object.entries(p.dailyActivityStatsResponse?.submissionCalendar??{})){
    const ms=Number(timestamp)*1000;
+   assert(Number.isSafeInteger(ms)&&ms%day===0,'Invalid calendar date');
    if(!n||ms>today)continue;
    assert(Number.isSafeInteger(n)&&n>0);
    active.add(ms);
