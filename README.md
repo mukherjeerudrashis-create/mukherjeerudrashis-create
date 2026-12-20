@@ -1,9 +1,9 @@
 <p>
 <a href="https://github.com/mukherjeerudrashis-create"><picture>
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./profile-mobile-dark.svg">
-  <source media="(max-width: 1050px)" srcset="./profile-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
-  <img align="top" width="100%" src="./profile-light.svg" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./header-mobile-dark.svg">
+  <source media="(max-width: 1050px)" srcset="./header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
+  <img align="top" width="100%" src="./header-light.svg" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
 </picture></a><a href="mailto:mukherjeerudrashis99@gmail.com"><picture>
   <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./email-mobile-dark.svg">
   <source media="(max-width: 1050px)" srcset="./email-mobile-light.svg">
