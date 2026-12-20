@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="456" height="704" viewBox="0 0 456 704" font-family="Consolas, Courier New, monospace">
 <rect width="456" height="866" rx="15" fill="#eff1f5"/>
-<g fill="#4c4f69" font-size="9">
+<g fill="#525252" font-size="9">
 <text x="47" y="36.3" textLength="361.8" lengthAdjust="spacingAndGlyphs"><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.</tspan><tspan opacity="0.72">;</tspan><tspan opacity="0.5">:&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:</tspan><tspan opacity="0.72">;</tspan><tspan opacity="0.5">~.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
 <text x="47" y="46.7" textLength="361.8" lengthAdjust="spacingAndGlyphs"><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan opacity="0.8">?</tspan><tspan opacity="0.5">~.</tspan><tspan opacity="0.72">;;</tspan><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;:</tspan><tspan opacity="0.72">;=;</tspan><tspan opacity="0.5">..~</tspan><tspan opacity="0.72">;</tspan><tspan opacity="0.5">~&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
 <text x="47" y="57.1" textLength="361.8" lengthAdjust="spacingAndGlyphs"><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan opacity="0.8">|</tspan><tspan opacity="0.5">...</tspan><tspan opacity="0.72">;=+</tspan><tspan opacity="0.5">.&#160;&#160;&#160;.:~</tspan><tspan opacity="0.72">==+;</tspan><tspan opacity="0.5">:~~</tspan><tspan opacity="0.72">;</tspan><tspan opacity="0.5">:&#160;&#160;&#160;&#160;.</tspan><tspan opacity="0.72">;=++;</tspan><tspan opacity="0.5">..:</tspan><tspan opacity="0.72">+==</tspan><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan></text>
@@ -40,48 +40,36 @@
 <text x="47" y="410.7" textLength="361.8" lengthAdjust="spacingAndGlyphs"><tspan opacity="0.5">&#160;&#160;&#160;&#160;</tspan><tspan opacity="0.72">+</tspan><tspan opacity="0.5">&#160;.:</tspan><tspan opacity="0.72">;+</tspan><tspan opacity="0.5">&#160;.~:&#160;&#160;&#160;&#160;&#160;&#160;.</tspan><tspan opacity="0.72">+</tspan>@%<tspan opacity="0.72">+</tspan><tspan opacity="0.5">.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan opacity="0.72">=</tspan>#@<tspan opacity="0.8">|</tspan><tspan opacity="0.5">&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan opacity="0.72">=;;=;</tspan><tspan opacity="0.5">~:..:::</tspan><tspan opacity="0.72">+</tspan><tspan opacity="0.5">&#160;&#160;</tspan></text>
 <g transform="translate(47 0)">
 <defs>
- <linearGradient id="white" x2="0" y2="1"><stop stop-color="#9695a9"/><stop offset=".49" stop-color="#e2e3ed"/><stop offset="1" stop-color="#f6f6fa"/></linearGradient>
- <linearGradient id="iris" x2="0" y2="1"><stop stop-color="#12121e"/><stop offset=".52" stop-color="#36313d"/><stop offset="1" stop-color="#736579"/></linearGradient>
- <pattern id="grain" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r=".8" fill="#4c4f69"/></pattern>
- <pattern id="paint" width="2.35" height="2.35" patternUnits="userSpaceOnUse"><circle cx="1.18" cy="1.18" r="1.02" fill="#9d405d"/></pattern>
+ <pattern id="grain" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r=".8" fill="#525252"/></pattern>
+ <pattern id="paint" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1.18" cy="1.18" r=".99" fill="#525252"/></pattern>
 </defs>
 <path d="M110 231L147 201 177 196 239 227 253 247 Q250 277 222 308 Q209 325 178 341 Q150 333 129 299 Q111 260 110 231" fill="url(#grain)" opacity=".17"/>
 <path d="M229 233 Q248 250 238 273 Q221 312 193 334 L222 310 243 283 259 248Z" fill="url(#grain)" opacity=".38"/>
-<path d="M150 192L172 191Q165 212 162 231 Q155 217 150 192 M127 261L139 266 Q142 302 156 323 Q135 307 127 261 M216 264L230 257 Q228 299 208 321 Q219 296 216 264" fill="url(#paint)" stroke="#9d405d" stroke-width=".75"/>
-<path d="M110 233Q112 280 142 312 Q161 335 178 341 Q207 331 228 303 L250 271" fill="none" stroke="#4c4f69" stroke-width="1.8" stroke-linecap="round" stroke-dasharray=".15 2.45"/>
-<path d="M108 197 L126 193 151 193 Q137 208 135 225 L132 207 121 228 122 209 114 227Z M171 192 L232 195 243 226 222 206 232 225 208 203 216 224 192 199 199 225 182 203 188 220Z" fill="url(#grain)" stroke="#4c4f69" stroke-width=".9" stroke-dasharray=".2 2" stroke-linecap="round"/>
+<path d="M150 192L172 191Q165 212 162 231 Q155 217 150 192 M127 261L139 266 Q142 302 156 323 Q135 307 127 261 M216 264L230 257 Q228 299 208 321 Q219 296 216 264" fill="url(#paint)" stroke="#525252" stroke-width=".6" opacity=".83"/>
+<path d="M110 233Q112 280 142 312 Q161 335 178 341 Q207 331 228 303 L250 271" fill="none" stroke="#525252" stroke-width="1.8" stroke-linecap="round" stroke-dasharray=".15 2.45"/>
+<path d="M108 197 L126 193 151 193 Q137 208 135 225 L132 207 121 228 122 209 114 227Z M171 192 L232 195 243 226 222 206 232 225 208 203 216 224 192 199 199 225 182 203 188 220Z" fill="url(#grain)" stroke="#525252" stroke-width=".9" stroke-dasharray=".2 2" stroke-linecap="round"/>
 <path d="M117 197 L149 193 139 203 127 208 129 202 116 214Z M172 193 L226 193 230 211 209 200 212 207 191 197 196 207Z" fill="url(#grain)" opacity=".55"/>
 <g transform="translate(141 250) rotate(6)">
- <path d="M-29 -19 Q-6 -22 19 -8 Q-1 -15 -29 -19" fill="#4c4f69"/>
- <path d="M-22 -10 Q-5 -18 14 -4" fill="none" stroke="#4c4f69" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray=".2 2.1" stroke-linecap="round"/>
- <path d="M-16 -6 C-9 -16 8 -12 14 2 Q12 11 1 11 Q-14 10 -16 -6" fill="url(#white)"/>
- <ellipse cx="1" cy=".2" rx="8.7" ry="10.5" fill="url(#iris)" stroke="#191824" stroke-width="1.4"/>
- <ellipse cx="1" cy=".2" rx="8" ry="10" fill="url(#grain)" opacity=".38"/>
- <ellipse cx="1" cy="-2" rx="5.1" ry="6.3" fill="#11101e"/>
- <path d="M-5 5 Q0 11 7 4" stroke="#ada8bb" stroke-width="1.6" stroke-dasharray=".2 2.1" stroke-linecap="round" fill="none"/>
- <ellipse cx="-1" cy="-3.5" rx="1.65" ry="2.2" fill="#fff"/>
- <circle cx="6" cy="1" r="1.08" fill="#f5f7ff"/>
- <path d="M-18 0 C-19 -15 5 -18 15 2 C5 -12 -13 -14 -18 0" fill="#4c4f69"/>
- <path d="M-15 -5 L-20 -8 M-12 -9 L-16 -12 M-8 -11 L-10 -14" stroke="#4c4f69" stroke-linecap="round" stroke-width="1.25"/>
- <path d="M-6 11 Q0 13 6 11" fill="none" stroke="#4c4f69" stroke-width="1.4" stroke-dasharray=".1 2.4" stroke-linecap="round"/>
- </g><g transform="translate(215 247) scale(-1.08 1.03)">
- <path d="M-29 -19 Q-6 -22 19 -8 Q-1 -15 -29 -19" fill="#4c4f69"/>
- <path d="M-22 -10 Q-5 -18 14 -4" fill="none" stroke="#4c4f69" stroke-opacity=".65" stroke-width="1.5" stroke-dasharray=".2 2.1" stroke-linecap="round"/>
- <path d="M-16 -6 C-9 -16 8 -12 14 2 Q12 11 1 11 Q-14 10 -16 -6" fill="url(#white)"/>
- <ellipse cx="1" cy=".2" rx="8.7" ry="10.5" fill="url(#iris)" stroke="#191824" stroke-width="1.4"/>
- <ellipse cx="1" cy=".2" rx="8" ry="10" fill="url(#grain)" opacity=".38"/>
- <ellipse cx="1" cy="-2" rx="5.1" ry="6.3" fill="#11101e"/>
- <path d="M-5 5 Q0 11 7 4" stroke="#ada8bb" stroke-width="1.6" stroke-dasharray=".2 2.1" stroke-linecap="round" fill="none"/>
- <ellipse cx="3" cy="-3.5" rx="1.65" ry="2.2" fill="#fff"/>
- <circle cx="-4" cy="1" r="1.08" fill="#f5f7ff"/>
- <path d="M-18 0 C-19 -15 5 -18 15 2 C5 -12 -13 -14 -18 0" fill="#4c4f69"/>
- <path d="M-15 -5 L-20 -8 M-12 -9 L-16 -12 M-8 -11 L-10 -14" stroke="#4c4f69" stroke-linecap="round" stroke-width="1.25"/>
- <path d="M-6 11 Q0 13 6 11" fill="none" stroke="#4c4f69" stroke-width="1.4" stroke-dasharray=".1 2.4" stroke-linecap="round"/>
+ <path d="M-29 -19 Q-6 -22 19 -8 Q-1 -15 -29 -19" fill="#525252"/>
+ <g fill="none" stroke="#525252" stroke-linecap="round">
+  <path d="M-17 -4 Q-5 -18 14 0" stroke-width="2.4" stroke-dasharray=".35 2.8"/>
+  <ellipse cx="1" cy="0" rx="7.1" ry="8.6" stroke-width="2.1" stroke-dasharray=".3 3.2" opacity=".86"/>
+  <path d="M-6 10 Q0 13 6 10" stroke-dasharray=".3 3" stroke-width="1.5" opacity=".65"/>
  </g>
-<path d="M161 258 Q162 263 158 276 Q161 281 166 286 Q160 283 156.5 276 Z M167 280 Q170 278 173 281Z" fill="#4c4f69"/>
+ <circle cx="-.8" cy="-2.5" r="1.9" fill="#525252"/>
+ </g><g transform="translate(215 247) scale(-1.08 1.03)">
+ <path d="M-29 -19 Q-6 -22 19 -8 Q-1 -15 -29 -19" fill="#525252"/>
+ <g fill="none" stroke="#525252" stroke-linecap="round">
+  <path d="M-17 -4 Q-5 -18 14 0" stroke-width="2.4" stroke-dasharray=".35 2.8"/>
+  <ellipse cx="1" cy="0" rx="7.1" ry="8.6" stroke-width="2.1" stroke-dasharray=".3 3.2" opacity=".86"/>
+  <path d="M-6 10 Q0 13 6 10" stroke-dasharray=".3 3" stroke-width="1.5" opacity=".65"/>
+ </g>
+ <circle cx="-.8" cy="-2.5" r="1.9" fill="#525252"/>
+ </g>
+<path d="M161 258 Q162 263 158 276 Q161 281 166 286 Q160 283 156.5 276 Z M167 280 Q170 278 173 281Z" fill="#525252"/>
 <path d="M157 275L161 267 168 283Z" fill="url(#grain)" opacity=".7"/>
-<path d="M166 307 Q179 304 198 308 Q180 307 166 307" fill="#4c4f69"/>
-<path d="M175 314 Q181 312 185 314 Q181 317 175 314" fill="#585870" opacity=".6"/>
+<path d="M166 307 Q179 304 198 308 Q180 307 166 307" fill="#525252"/>
+<path d="M175 314 Q181 312 185 314 Q181 317 175 314" fill="#525252" opacity=".6"/>
 </g>
 </g><g font-size="14">
 <text x="18" y="444" textLength="420" lengthAdjust="spacingAndGlyphs"><tspan fill="#4c4f69">Rudrashis&#160;Mukherjee&#160;</tspan><tspan fill="#9ca0b0">——————————————————————————————</tspan></text>

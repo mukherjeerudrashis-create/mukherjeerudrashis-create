@@ -1,24 +1,24 @@
 <p>
 <a href="https://github.com/mukherjeerudrashis-create"><picture>
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./header-mobile-dark.svg?v=2">
-  <source media="(max-width: 1050px)" srcset="./header-mobile-light.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=2">
-  <img align="top" width="100%" src="./header-light.svg?v=2" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./header-mobile-dark.svg?v=3">
+  <source media="(max-width: 1050px)" srcset="./header-mobile-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg?v=3">
+  <img align="top" width="100%" src="./header-light.svg?v=3" alt="Rudrashis Mukherjee · IIIT Naya Raipur · Data science, machine learning and DSA · GitHub profile">
 </picture></a><a href="mailto:mukherjeerudrashis99@gmail.com"><picture>
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./email-mobile-dark.svg?v=2">
-  <source media="(max-width: 1050px)" srcset="./email-mobile-light.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="./email-dark.svg?v=2">
-  <img align="top" width="100%" src="./email-light.svg?v=2" alt="Email · mukherjeerudrashis99@gmail.com">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./email-mobile-dark.svg?v=3">
+  <source media="(max-width: 1050px)" srcset="./email-mobile-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="./email-dark.svg?v=3">
+  <img align="top" width="100%" src="./email-light.svg?v=3" alt="Email · mukherjeerudrashis99@gmail.com">
 </picture></a><a href="https://www.linkedin.com/in/rudrashis-mukherjee-479a04381/"><picture>
-  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./linkedin-mobile-dark.svg?v=2">
-  <source media="(max-width: 1050px)" srcset="./linkedin-mobile-light.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="./linkedin-dark.svg?v=2">
-  <img align="top" width="100%" src="./linkedin-light.svg?v=2" alt="LinkedIn · Rudrashis Mukherjee">
+  <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./linkedin-mobile-dark.svg?v=3">
+  <source media="(max-width: 1050px)" srcset="./linkedin-mobile-light.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="./linkedin-dark.svg?v=3">
+  <img align="top" width="100%" src="./linkedin-light.svg?v=3" alt="LinkedIn · Rudrashis Mukherjee">
 </picture></a><a href="https://x.com/rudrashis_nerd"><picture>
   <source media="(max-width: 1050px) and (prefers-color-scheme: dark)" srcset="./x-mobile-dark.svg">
   <source media="(max-width: 1050px)" srcset="./x-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./x-dark.svg">
-  <img align="top" width="100%" src="./x-light.svg" alt="X · @rudrashis_nerd">
+  <source media="(prefers-color-scheme: dark)" srcset="./x-dark.svg?v=3">
+  <img align="top" width="100%" src="./x-light.svg?v=3" alt="X · @rudrashis_nerd">
 </picture></a>
 </p>
 
