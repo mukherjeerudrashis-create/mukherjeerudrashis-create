@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="456" height="470" viewBox="0 0 456 470" font-family="Consolas, Courier New, monospace">
- <title>DSA journey · Codolio · 25 Dec 2026</title>
+ <title>DSA journey · Codolio · 26 Dec 2026</title>
  <defs>
   <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#cba6f7"/></pattern>
   <pattern id="grip" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#cdd6f4"/></pattern>
@@ -16,7 +16,7 @@
  </style>
  <rect width="456" height="470" rx="15" fill="#1e1e2e"/>
 <text x="20" y="39" font-size="17" fill="#cba6f7" text-anchor="start" font-weight="700">DSA journey</text>
-<text x="436" y="39" font-size="13" fill="#a6adc8" text-anchor="end" font-weight="400">Codolio · 25 Dec 2026</text>
+<text x="436" y="39" font-size="13" fill="#a6adc8" text-anchor="end" font-weight="400">Codolio · 26 Dec 2026</text>
 <rect x="20" y="67" width="8" height="40" fill="url(#grip)"/>
 <text x="36" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">631</text>
 <text x="36" y="108" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">Total solved</text>
@@ -60,7 +60,7 @@
 <rect class="column" style="animation-delay:845ms" x="367.63" y="363.17" width="13" height="56.83" fill="url(#dots)" opacity="0.65"/>
 <rect class="column" style="animation-delay:910ms" x="392.38" y="311.5" width="13" height="108.5" fill="url(#dots)" opacity="0.65"/>
 <rect class="column" style="animation-delay:975ms" x="417.13" y="420" width="13" height="0" fill="#89dceb" opacity="0.25"/>
-<text x="423.63" y="445" font-size="12" fill="#a6adc8" text-anchor="end" font-weight="400">25 Dec</text>
+<text x="423.63" y="445" font-size="12" fill="#a6adc8" text-anchor="end" font-weight="400">26 Dec</text>
 <polyline class="trend" points="52.38,265 77.13,342.5 101.88,363.17 126.63,270.17 151.38,352.83 176.13,337.33 200.88,337.33 225.63,285.67 250.38,296 275.13,321.83 299.88,296 324.63,368.33 349.38,363.17 374.13,363.17 398.88,311.5 423.63,420" fill="none" stroke="#cba6f7" stroke-width="1.6" pathLength="1" stroke-dasharray="1 1"/>
 <g class="point" style="animation-delay:350ms">
    <rect x="48.38" y="261" width="8" height="8" fill="#1e1e2e" stroke="#cba6f7" stroke-width="2"/>
