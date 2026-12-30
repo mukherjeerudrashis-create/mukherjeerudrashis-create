@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="456" height="470" viewBox="0 0 456 470" font-family="Consolas, Courier New, monospace">
- <title>DSA journey · Codolio · 30 Dec 2026</title>
+ <title>DSA journey · Codolio · 31 Dec 2026</title>
  <defs>
   <pattern id="dots" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#cba6f7"/></pattern>
   <pattern id="grip" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#cdd6f4"/></pattern>
@@ -16,21 +16,21 @@
  </style>
  <rect width="456" height="470" rx="15" fill="#1e1e2e"/>
 <text x="20" y="39" font-size="17" fill="#cba6f7" text-anchor="start" font-weight="700">DSA journey</text>
-<text x="436" y="39" font-size="13" fill="#a6adc8" text-anchor="end" font-weight="400">Codolio · 30 Dec 2026</text>
+<text x="436" y="39" font-size="13" fill="#a6adc8" text-anchor="end" font-weight="400">Codolio · 31 Dec 2026</text>
 <rect x="20" y="67" width="8" height="40" fill="url(#grip)"/>
-<text x="36" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">631</text>
+<text x="36" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">648</text>
 <text x="36" y="108" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">Total solved</text>
 <rect x="162" y="67" width="8" height="40" fill="url(#grip)"/>
-<text x="178" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">208</text>
+<text x="178" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">225</text>
 <text x="178" y="108" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">DSA solved</text>
 <rect x="304" y="67" width="8" height="40" fill="url(#grip)"/>
-<text x="320" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">325</text>
+<text x="320" y="90" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">334</text>
 <text x="320" y="108" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">Active days</text>
 <rect x="20" y="133" width="8" height="40" fill="url(#grip)"/>
 <text x="36" y="156" font-size="26" fill="#cdd6f4" text-anchor="start" font-weight="400">32d</text>
 <text x="36" y="174" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">Best streak</text>
 <rect x="232" y="133" width="8" height="40" fill="url(#grip)"/>
-<text x="248" y="156" font-size="26" fill="#89dceb" text-anchor="start" font-weight="400">0d</text>
+<text x="248" y="156" font-size="26" fill="#89dceb" text-anchor="start" font-weight="400">7d</text>
 <text x="248" y="174" font-size="13" fill="#a6adc8" text-anchor="start" font-weight="400">Current streak</text>
 <text x="20" y="217" font-size="14" fill="#cdd6f4" text-anchor="start" font-weight="700">Weekly submissions</text>
 <text x="436" y="217" font-size="12" fill="#a6adc8" text-anchor="end" font-weight="400">LeetCode + GeeksforGeeks</text>
@@ -58,10 +58,10 @@
 <rect class="column" style="animation-delay:780ms" x="342.88" y="363.17" width="13" height="56.83" fill="url(#dots)" opacity="0.65"/>
 <text x="349.38" y="445" font-size="12" fill="#a6adc8" text-anchor="middle" font-weight="400">13 Dec</text>
 <rect class="column" style="animation-delay:845ms" x="367.63" y="311.5" width="13" height="108.5" fill="url(#dots)" opacity="0.65"/>
-<rect class="column" style="animation-delay:910ms" x="392.38" y="420" width="13" height="0" fill="url(#dots)" opacity="0.65"/>
-<rect class="column" style="animation-delay:975ms" x="417.13" y="420" width="13" height="0" fill="#89dceb" opacity="0.25"/>
-<text x="423.63" y="445" font-size="12" fill="#a6adc8" text-anchor="end" font-weight="400">30 Dec</text>
-<polyline class="trend" points="52.38,342.5 77.13,363.17 101.88,270.17 126.63,352.83 151.38,337.33 176.13,337.33 200.88,285.67 225.63,296 250.38,321.83 275.13,296 299.88,368.33 324.63,363.17 349.38,363.17 374.13,311.5 398.88,420 423.63,420" fill="none" stroke="#cba6f7" stroke-width="1.6" pathLength="1" stroke-dasharray="1 1"/>
+<rect class="column" style="animation-delay:910ms" x="392.38" y="316.67" width="13" height="103.33" fill="url(#dots)" opacity="0.65"/>
+<rect class="column" style="animation-delay:975ms" x="417.13" y="368.33" width="13" height="51.67" fill="#89dceb" opacity="0.25"/>
+<text x="423.63" y="445" font-size="12" fill="#a6adc8" text-anchor="end" font-weight="400">31 Dec</text>
+<polyline class="trend" points="52.38,342.5 77.13,363.17 101.88,270.17 126.63,352.83 151.38,337.33 176.13,337.33 200.88,285.67 225.63,296 250.38,321.83 275.13,296 299.88,368.33 324.63,363.17 349.38,363.17 374.13,311.5 398.88,316.67 423.63,368.33" fill="none" stroke="#cba6f7" stroke-width="1.6" pathLength="1" stroke-dasharray="1 1"/>
 <g class="point" style="animation-delay:350ms">
    <rect x="48.38" y="338.5" width="8" height="8" fill="#1e1e2e" stroke="#cba6f7" stroke-width="2"/>
    <text x="52.38" y="330.5" font-size="12" fill="#cdd6f4" text-anchor="middle" font-weight="400">15</text></g>
@@ -105,9 +105,9 @@
    <rect x="370.13" y="307.5" width="8" height="8" fill="#1e1e2e" stroke="#cba6f7" stroke-width="2"/>
    <text x="374.13" y="299.5" font-size="12" fill="#cdd6f4" text-anchor="middle" font-weight="400">21</text></g>
 <g class="point" style="animation-delay:1540ms">
-   <rect x="394.88" y="416" width="8" height="8" fill="#1e1e2e" stroke="#cba6f7" stroke-width="2"/>
-   <text x="398.88" y="408" font-size="12" fill="#cdd6f4" text-anchor="middle" font-weight="400">0</text></g>
+   <rect x="394.88" y="312.67" width="8" height="8" fill="#1e1e2e" stroke="#cba6f7" stroke-width="2"/>
+   <text x="398.88" y="304.67" font-size="12" fill="#cdd6f4" text-anchor="middle" font-weight="400">20</text></g>
 <g class="point" style="animation-delay:1625ms">
-   <rect x="419.63" y="416" width="8" height="8" fill="#1e1e2e" stroke="#89dceb" stroke-width="2"/>
-   <text x="423.63" y="408" font-size="12" fill="#89dceb" text-anchor="middle" font-weight="400">0</text></g>
+   <rect x="419.63" y="364.33" width="8" height="8" fill="#1e1e2e" stroke="#89dceb" stroke-width="2"/>
+   <text x="423.63" y="356.33" font-size="12" fill="#89dceb" text-anchor="middle" font-weight="400">10</text></g>
 </svg>
